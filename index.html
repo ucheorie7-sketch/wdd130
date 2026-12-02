@@ -4,42 +4,74 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Orie Onugu | WDD 130</title>
-  <meta name="description" content=" Orie Onugu's WDD 130 home page for BYU-Idaho. Learn about Nigeria, my web development projects and course work.">
+  <title>Dry Oar | Home | White Water Rafting</title>
+  <meta name="description" content="Dry Oar White Water Rafting home page. Book an adventure, sign up for our newsletter, and explore trips for families and groups.">
   <meta name="author" content="Orie Onugu">
-  <link rel="stylesheet" href="styles/styles.css">
+  <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
 <body>
   <header>
+    <img src="images/logo.png" alt="White Water Rafting Logo">
     <nav>
-      <a href="#">Home</a>
-      <a href="#">Rafting Website</a>
-      <a href="#">Site plan</a>
-      <a href="https://linkedin.com" target="_blank">LinkedIn</a>
-      <a href="https://facebook.com" target="_blank">Facebook</a>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="trips.html">Trips</a>
+      <a href="contact.html">Contact Us</a>
     </nav>
   </header>
 
-  <div class="grid">
-    <main>
-      <h1>Orie Onugu | WDD 130</h1>
-      <img src="images/profile.jpg" alt="Hello, my name is Orie Onugu" width="200">
-      <p>Hello! My name is Orie Onugu and I am from Calabar, Cross River State, Nigeria. I love learning, creativity, and building beautiful things on the web. I am currently studying Web Design and Development at BYU-Idaho and I enjoy exploring new technologies.</p>
-      <ul class="box">
-        <li><a href="https://www.churchofjesuschrist.org/temples/details/aba-nigeria-temple?lang=eng" target="_blank">Aba Nigeria Temple</a></li>
-        <li><a href="https://www.churchofjesuschrist.org/temples/details/accra-ghana-temple?lang=eng" target="_blank">Accra Ghana Temple</a></li>
-        <li><a href="https://www.churchofjesuschrist.org/temples/details/johannesburg-south-africa-temple?lang=eng" target="_blank">Johannesburg South Africa Temple</a></li>
-      </ul>
-    </main>
-    <aside class="box">
-      <h2>Cross River State,Nigeria</h2>
-      <img src="images/nigeria.jpg" alt="Nigeria landscape">
-      <p>Nigeria is a country in West Africa, known for its rich culture, diverse people, delicious food like jollof rice and afang soup, and beautiful places like Calabar, Obudu Mountain Resort, and Lagos. It is the most populous country in Africa and home to over 250 ethnic groups.</p>
-    </aside>
-    <footer>
-      <p>©2026 🦁 Orie Onugu 🦁 Calabar, Nigeria</p>
-    </footer>
+  <main>
+    <div class="hero">
+      <img src="images/hero.jpg" alt="White water rafting adventure">
+      <h1>Have An Adventure</h1>
+      <article>
+        <p>Make Memories with Dry Oar. Life is a journey, not a destination. Join us for the ride of your life!</p>
+      </article>
+    </div>
+
+    <section class="home-grid">
+      <div class="newsletter">
+        <h2>Sign Up for Our Newsletter</h2>
+        <p>Get trip deals, safety tips, and adventure stories in your inbox.</p>
+        <form action="#" method="post">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+          <button type="submit">Sign Me Up</button>
+        </form>
+      </div>
+
+      <div class="cta">
+        <h2>Ready for the Adventure of a Lifetime?</h2>
+        <p>Don't just watch it. Live it. Book your trip today!</p>
+        <a class="cta-button" href="trips.html">Book Now - View Trips</a>
+      </div>
+    </section>
+
+    <section class="home-grid-2">
+      <img src="images/happy-client.jpg" alt="Rafting through rapids">
+      <div>
+        <h2>We Run Rivers to Relax, Learn, and Enjoy</h2>
+        <p>We believe there is nothing like a river trip for relaxing. From the calm water to the thrilling rapids, our guides help you enjoy every moment safely.</p>
+      </div>
+      <img src="images/hero.jpg" alt="Group rafting together">
+      <div>
+        <h2>Perfect for Families and Groups</h2>
+        <p>Whether it is your first time or you are an expert, we have a trip for you. Bring your family, friends, or team and make memories that last forever.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>©2026 | White Water Rafting | Orie Onugu</p>
+    <nav class="socialmedia">
+      <a href="https://facebook.com"><img src="images/facebook.png" alt="Facebook"></a>
+      <a href="https://twitter.com"><img src="images/twitter.png" alt="Twitter"></a>
+      <a href="https://instagram.com"><img src="images/instagram.png" alt="Instagram"></a>
+    </nav>
+  </footer>
 </body>
 
 </html>
